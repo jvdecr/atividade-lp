@@ -28,14 +28,12 @@ app.get("/subtracao/:a/:b", (req, res) =>{
     res.send(`Resultado: ${resultado}`);
 });
 
-app.get("/soma/:a/:b", (req, res) =>{
+app.get("/multiplicacao/:a/:b", (req, res) =>{
     const a = Number(req.params.a);
     const b = Number(req.params.b);
     const resultado = a * b;
     res.send(`Resultado: ${resultado}`);
 });
-
-
 
 const PORTA = 6767;
 app.listen(PORTA, () =>{
